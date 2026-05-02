@@ -1,0 +1,28 @@
+@import "tailwindcss";
+
+@theme {
+  --color-navy-950: #0a0e1a;
+  --color-navy-900: #0d1526;
+  --color-navy-800: #111d35;
+  --color-navy-700: #162744;
+  --color-navy-600: #1b3154;
+  --color-gold-500: #c9a84c;
+  --color-gold-400: #d4b85e;
+  --color-gold-300: #e0c97a;
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background-color: var(--color-navy-950);
+  color: white;
+  overflow-x: hidden;
+}
+
+::selection {
+  background-color: var(--color-gold-500);
+  color: var(--color-navy-950);
+}
