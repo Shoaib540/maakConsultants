@@ -20,9 +20,41 @@ body {
   background-color: var(--color-navy-950);
   color: white;
   overflow-x: hidden;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Justify all paragraph and description text */
+p, .text-justify {
+  text-align: justify;
 }
 
 ::selection {
   background-color: var(--color-gold-500);
   color: var(--color-navy-950);
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0a0e1a;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c9a84c33;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #c9a84c66;
+}
+
+/* Fix select dropdown dark background */
+select option {
+  background-color: #0d1526;
+  color: white;
 }
