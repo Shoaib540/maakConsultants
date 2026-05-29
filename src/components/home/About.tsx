@@ -6,7 +6,7 @@ import Link from "next/link";
 import { ArrowRight, CheckCircle } from "lucide-react";
 
 const highlights = [
-  "20+ years of proven excellence in study abroad guidance",
+  "6+ years of proven excellence in study abroad guidance",
   "250+ partner universities across 13+ countries",
   "98% visa success rate with expert preparation",
   "Personalized approach tailored to your goals",
@@ -27,10 +27,10 @@ export default function About() {
               <span className="text-[#c9a84c]">Global Success Stories</span>
             </h2>
             <p className="mt-6 text-white/80 leading-relaxed">
-              For over two decades, MAK Consultants has stood as Pakistan&apos;s premier study abroad consultancy, empowering ambitious students to achieve their international education goals. Established in 2003, we have earned recognition as one of the most trusted higher education consultants in the country.
+              Since 2020, MAK Consultants has stood as Pakistan&apos;s premier study abroad consultancy, empowering ambitious students to achieve their international education goals. Established in 2020, we have earned recognition as one of the most trusted higher education consultants in the country.
             </p>
             <p className="mt-4 text-white/80 leading-relaxed">
-              Our team of seasoned foreign education specialists provides comprehensive guidance from selecting the right institution and program to securing scholarships, preparing visa applications, and ensuring a smooth transition abroad. With a student first philosophy and transparent processes, we have helped over 50,000 students build brighter futures.
+              Our team of seasoned foreign education specialists provides comprehensive guidance from selecting the right institution and program to securing scholarships, preparing visa applications, and ensuring a smooth transition abroad. With a student first philosophy and transparent processes, we have helped over 1000+ students build brighter futures.
             </p>
 
             <ul className="mt-8 space-y-3">
@@ -72,7 +72,7 @@ export default function About() {
                       <span className="text-3xl">🎓</span>
                     </div>
                     <div>
-                      <p className="text-white font-bold text-2xl">Since 2003</p>
+                      <p className="text-white font-bold text-2xl">Since 2020</p>
                       <p className="text-white/70 text-sm">Guiding Students Worldwide</p>
                     </div>
                   </div>
@@ -81,7 +81,7 @@ export default function About() {
 
                   <div className="grid grid-cols-2 gap-4">
                     <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5">
-                      <p className="text-[#c9a84c] font-bold text-xl">12+</p>
+                      <p className="text-[#c9a84c] font-bold text-xl">2</p>
                       <p className="text-white/70 text-xs mt-1">Global Offices</p>
                     </div>
                     <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5">
@@ -93,8 +93,8 @@ export default function About() {
                       <p className="text-white/70 text-xs mt-1">Partner Unis</p>
                     </div>
                     <div className="p-4 rounded-xl bg-white/[0.03] border border-white/5">
-                      <p className="text-[#c9a84c] font-bold text-xl">50K+</p>
-                      <p className="text-white/70 text-xs mt-1">Success Stories</p>
+                      <p className="text-[#c9a84c] font-bold text-xl">1000+</p>
+                      <p className="text-white/70 text-xs mt-1">Students Placed</p>
                     </div>
                   </div>
 

@@ -7,8 +7,8 @@ import { Shield, Clock, HeartHandshake, TrendingUp, Award, Users } from "lucide-
 const reasons = [
   {
     icon: <Shield size={24} />,
-    title: "Trusted Since 2003",
-    description: "Over two decades of experience guiding Pakistani students to world class institutions abroad",
+    title: "Trusted Since 2020",
+    description: "Over six years of experience guiding Pakistani students to world class institutions abroad",
   },
   {
     icon: <HeartHandshake size={24} />,
