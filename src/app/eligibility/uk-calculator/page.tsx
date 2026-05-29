@@ -215,7 +215,7 @@ export default function UKCalculatorPage() {
               </div>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-                <a href="https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20checked%20my%20UK%20eligibility" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-[#c9a84c] text-[#0a0e1a] px-6 py-4 rounded-xl text-sm font-semibold">Book Consultation <ArrowRight size={16} /></a>
+                <a href="https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20checked%20my%20UK%20eligibility" target="_blank" rel="noopener noreferrer" className="flex items-center justify-center gap-2 bg-[#c9a84c] text-[#0a0e1a] px-6 py-4 rounded-xl text-sm font-semibold">Book Consultation <ArrowRight size={16} /></a>
                 <button onClick={() => setResult(null)} className="flex items-center justify-center gap-2 border border-white/10 text-white px-6 py-4 rounded-xl text-sm cursor-pointer hover:bg-white/5 transition-colors">Recalculate</button>
               </div>
             </motion.div>

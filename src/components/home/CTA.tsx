@@ -46,7 +46,7 @@ export default function CTA() {
 
             <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
               <a
-                href="https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation"
+                href="https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-[#c9a84c] hover:bg-[#d4b85e] text-[#0a0e1a] px-8 py-4 rounded-full text-sm font-bold transition-all duration-300"
@@ -55,8 +55,8 @@ export default function CTA() {
                 Free Consultation on WhatsApp
                 <ArrowRight size={16} />
               </a>
-              <a href="tel:+923001234567" className="inline-flex items-center gap-2 border-2 border-white/20 text-white px-8 py-4 rounded-full text-sm font-medium hover:bg-white/5 transition-all duration-300">
-                Call Now: +92 300 123 4567
+              <a href="tel:+923138111170" className="inline-flex items-center gap-2 border-2 border-white/20 text-white px-8 py-4 rounded-full text-sm font-medium hover:bg-white/5 transition-all duration-300">
+                Call Now: +92 313 8111170
               </a>
             </div>
           </div>

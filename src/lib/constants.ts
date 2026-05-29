@@ -81,10 +81,10 @@ export const COUNTRIES = [
 ];
 
 export const STATS = [
-  { value: "20+", label: "Years of Excellence" },
+  { value: "6+", label: "Years of Excellence" },
   { value: "250+", label: "Partner Institutions" },
-  { value: "12", label: "Global Offices" },
-  { value: "50,000+", label: "Students Placed" },
+  { value: "2", label: "Global Offices" },
+  { value: "1000+", label: "Students Placed" },
 ];
 
 export const TESTIMONIALS = [

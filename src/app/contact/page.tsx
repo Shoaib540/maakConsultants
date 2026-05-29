@@ -187,8 +187,8 @@ export default function ContactPage() {
                       </div>
                       <div>
                         <p className="text-white font-medium text-sm">Phone</p>
-                        <a href="tel:+923001234567" className="text-white/80 text-sm mt-1 hover:text-[#c9a84c] transition-colors">
-                          +92 300 123 4567
+                        <a href="tel:+923138111170" className="text-white/80 text-sm mt-1 hover:text-[#c9a84c] transition-colors">
+                          +92 313 8111170
                         </a>
                       </div>
                     </div>
@@ -199,8 +199,8 @@ export default function ContactPage() {
                       </div>
                       <div>
                         <p className="text-white font-medium text-sm">Email</p>
-                        <a href="mailto:info@makconsultants.com" className="text-white/80 text-sm mt-1 hover:text-[#c9a84c] transition-colors">
-                          info@makconsultants.com
+                        <a href="mailto:info@maakconsultants.com" className="text-white/80 text-sm mt-1 hover:text-[#c9a84c] transition-colors">
+                          Info@maakconsultants.com
                         </a>
                       </div>
                     </div>
@@ -229,7 +229,7 @@ export default function ContactPage() {
                       <div className="w-2 h-2 rounded-full bg-[#c9a84c]" />
                       <span className="text-white text-sm">Find Scholarships</span>
                     </Link>
-                    <a href="https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-4 rounded-xl border border-white/5 bg-white/[0.02] hover:border-[#c9a84c]/20 transition-all">
+                    <a href="https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" target="_blank" rel="noopener noreferrer" className="flex items-center gap-3 p-4 rounded-xl border border-white/5 bg-white/[0.02] hover:border-[#c9a84c]/20 transition-all">
                       <div className="w-2 h-2 rounded-full bg-[#c9a84c]" />
                       <span className="text-white text-sm">WhatsApp Consultation</span>
                     </a>

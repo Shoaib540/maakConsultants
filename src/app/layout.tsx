@@ -10,7 +10,7 @@ export const metadata: Metadata = {
     template: "%s | MAK Consultants - Study Abroad Experts Pakistan",
   },
   description:
-    "MAK Consultants is Pakistan's leading study abroad consultancy based in Mardan. Expert guidance for UK university admission, USA student visa, Canada PR, Australia study visa, scholarships, IELTS preparation, and career counselling. 250+ partner universities, 98% visa success rate, 50,000+ students placed since 2003. Free consultation available.",
+    "MAK Consultants is Pakistan's leading study abroad consultancy based in Mardan. Expert guidance for UK university admission, USA student visa, Canada PR, Australia study visa, scholarships, IELTS preparation, and career counselling. 250+ partner universities, 98% visa success rate, 1000+ students placed since 2020. Free consultation available.",
   keywords: [
     "study abroad consultants Pakistan",
     "best education consultants Mardan",
@@ -43,7 +43,7 @@ export const metadata: Metadata = {
   ],
   openGraph: {
     title: "MAK Consultants | Best Study Abroad Consultants in Pakistan",
-    description: "Pakistan's #1 study abroad consultancy with 98% visa success rate. Expert guidance for UK, USA, Canada, Australia university admissions and scholarships. 50,000+ students placed. Free consultation.",
+    description: "Pakistan's #1 study abroad consultancy with 98% visa success rate. Expert guidance for UK, USA, Canada, Australia university admissions and scholarships. 1000+ students placed. Free consultation.",
     type: "website",
     locale: "en_US",
     siteName: "MAK Consultants",
@@ -67,6 +67,11 @@ export const metadata: Metadata = {
       "max-image-preview": "large",
       "max-snippet": -1,
     },
+  },
+  icons: {
+    icon: "/logo1.png",
+    shortcut: "/logo1.png",
+    apple: "/logo1.png",
   },
 };
 
@@ -100,7 +105,7 @@ export default function RootLayout({
               alternateName: "MAAK Consultants",
               url: "https://www.maakconsultants.com",
               logo: "https://www.maakconsultants.com/logo1.png",
-              description: "Pakistan's leading study abroad consultancy offering expert guidance for UK, USA, Canada, Australia university admissions, student visa processing, scholarships, and career counselling since 2003.",
+              description: "Pakistan's leading study abroad consultancy offering expert guidance for UK, USA, Canada, Australia university admissions, student visa processing, scholarships, and career counselling since 2020.",
               address: {
                 "@type": "PostalAddress",
                 streetAddress: "Near PRC Chowk, Opposite DPO Office, Mardan Trade Centre",
@@ -108,9 +113,13 @@ export default function RootLayout({
                 addressRegion: "KPK",
                 addressCountry: "PK",
               },
-              telephone: "+923001234567",
+              telephone: "+923138111170",
               email: "info@maakconsultants.com",
-              sameAs: [],
+              sameAs: [
+                "https://www.facebook.com/share/1aoj3AWrGs/?mibextid=wwXIfr",
+                "https://www.instagram.com/mak.__consultancy_mardan_kpk?igsh=eTR0b3Bkb3J4a3No",
+                "https://www.tiktok.com/@makconsultancymardan",
+              ],
               areaServed: {
                 "@type": "Country",
                 name: "Pakistan",

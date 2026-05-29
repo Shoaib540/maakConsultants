@@ -13,7 +13,7 @@ const slides = [
     heading: "Your Dreams\nOur Expertise\nYour Future in the",
     highlight: "USA",
     description: "We make your study abroad journey to America simple, successful, and stress free with top universities, F1 visa guidance, and scholarship support",
-    cta1: { text: "Free Consultation", href: "https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" },
+    cta1: { text: "Free Consultation", href: "https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" },
     cta2: { text: "Explore USA Universities", href: "/countries#us" },
     features: [
       { icon: "guidance", label: "Expert Guidance", sub: "Application to Visa" },
@@ -28,7 +28,7 @@ const slides = [
     highlight: "United Kingdom",
     headingAfter: "\nBuild a Better Future",
     description: "Get expert guidance for admission, visa and a successful journey to your dream UK university with Russell Group and top ranked institutions",
-    cta1: { text: "Free Consultation", href: "https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" },
+    cta1: { text: "Free Consultation", href: "https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" },
     cta2: { text: "Explore UK Universities", href: "/countries#gb" },
     features: [
       { icon: "guidance", label: "Personalized Guidance", sub: "Tailored to Your Goals" },
@@ -43,7 +43,7 @@ const slides = [
     heading: "From Pakistan to USA\nWe Make It",
     highlight: "Possible",
     description: "Expert guidance for admissions, scholarships and student visa to top US universities where your American dream starts here",
-    cta1: { text: "Free Consultation", href: "https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" },
+    cta1: { text: "Free Consultation", href: "https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" },
     cta2: { text: "Check Eligibility", href: "/eligibility" },
     features: [
       { icon: "guidance", label: "Expert Counselors", sub: "Experienced and Reliable" },
@@ -58,7 +58,7 @@ const slides = [
     heading: "Study Worldwide\nLimitless",
     highlight: "Opportunities",
     description: "From Pakistan to the world we open doors to top universities across the globe including UK, USA, Canada, Australia, Europe and beyond",
-    cta1: { text: "Free Consultation", href: "https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" },
+    cta1: { text: "Free Consultation", href: "https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation" },
     cta2: { text: "Explore Destinations", href: "/countries" },
     features: [
       { icon: "guidance", label: "Global Network", sub: "Across 13+ Countries" },
@@ -73,7 +73,7 @@ const slides = [
     heading: "Your Gateway to\nInternational",
     highlight: "Education",
     description: "Expert visa consultancy, university placement, and complete travel support where we handle everything so you can focus on your future",
-    cta1: { text: "Start Your Journey", href: "https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20want%20to%20start%20my%20journey" },
+    cta1: { text: "Start Your Journey", href: "https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20want%20to%20start%20my%20journey" },
     cta2: { text: "Our Services", href: "/services" },
     features: [
       { icon: "guidance", label: "Personalized Guidance", sub: "Tailored to Your Goals" },
@@ -88,7 +88,7 @@ const slides = [
     highlight: "Counselling",
     headingAfter: "\nFor Your Success",
     description: "Our experienced counselors help you identify the right career path, select the best universities, and plan your academic journey for maximum success",
-    cta1: { text: "Free Consultation", href: "https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20need%20career%20counselling" },
+    cta1: { text: "Free Consultation", href: "https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20need%20career%20counselling" },
     cta2: { text: "Our Services", href: "/services" },
     features: [
       { icon: "guidance", label: "Career Profiling", sub: "Find Your Path" },
@@ -103,7 +103,7 @@ const slides = [
     highlight: "Visa",
     headingAfter: "\nProcessing",
     description: "Our dedicated visa team ensures a smooth and successful visa application process with 98% success rate and end to end documentation support",
-    cta1: { text: "Free Consultation", href: "https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20need%20visa%20assistance" },
+    cta1: { text: "Free Consultation", href: "https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20need%20visa%20assistance" },
     cta2: { text: "Our Services", href: "/services" },
     features: [
       { icon: "visa", label: "Visa Processing", sub: "98% Success Rate" },
@@ -118,7 +118,7 @@ const slides = [
     highlight: "Support",
     headingAfter: "\nFrom Start to Finish",
     description: "From visa applications to flight bookings, accommodation arrangements, and pre departure orientation we handle every detail of your travel",
-    cta1: { text: "Free Consultation", href: "https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20need%20travel%20and%20visa%20support" },
+    cta1: { text: "Free Consultation", href: "https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20need%20travel%20and%20visa%20support" },
     cta2: { text: "Learn More", href: "/services" },
     features: [
       { icon: "visa", label: "Visa Processing", sub: "98% Success Rate" },

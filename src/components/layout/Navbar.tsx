@@ -76,7 +76,7 @@ export default function Navbar() {
           {/* CTA + Mobile Toggle */}
           <div className="flex items-center gap-4">
             <a
-              href="https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation"
+              href="https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation"
               target="_blank"
               rel="noopener noreferrer"
               className="hidden sm:inline-flex items-center gap-2 bg-gradient-to-r from-[#c9a84c] to-[#d4b85e] text-[#0a0e1a] px-5 py-2.5 rounded-full text-sm font-semibold hover:shadow-lg hover:shadow-[#c9a84c]/20 transition-all duration-300"
@@ -134,7 +134,7 @@ export default function Navbar() {
                 className="pt-4"
               >
                 <a
-                  href="https://wa.me/923001234567?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation"
+                  href="https://wa.me/923138111170?text=Hi%20MAK%20Consultants%2C%20I%20want%20a%20free%20consultation"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center justify-center gap-2 bg-gradient-to-r from-[#c9a84c] to-[#d4b85e] text-[#0a0e1a] px-6 py-3 rounded-full text-sm font-semibold w-full"

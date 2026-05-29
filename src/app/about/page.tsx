@@ -36,7 +36,7 @@ export default function AboutPage() {
             transition={{ delay: 0.2 }}
             className="mt-6 text-white text-lg max-w-2xl mx-auto font-light"
           >
-            Two decades of excellence in guiding students toward international academic success
+            Six years of excellence in guiding students toward international academic success
           </motion.p>
         </div>
       </section>
@@ -48,32 +48,32 @@ export default function AboutPage() {
             <AnimatedSection>
               <span className="text-[#c9a84c] text-sm font-medium tracking-wider uppercase">Our Story</span>
               <h2 className="mt-3 text-3xl md:text-4xl font-bold text-white">
-                Building Bridges to <span className="text-[#c9a84c]">Global Education</span> Since 2003
+                Building Bridges to <span className="text-[#c9a84c]">Global Education</span> Since 2020
               </h2>
               <p className="mt-6 text-white/80 leading-relaxed">
-                MAK Consultants was founded with a singular vision to democratize access to world class international education for Pakistani students. What started as a small advisory office has grown into one of Pakistan&apos;s most recognized study abroad consultancies.
+                MAK Consultants was founded in 2020 with a singular vision to democratize access to world class international education for Pakistani students. What started as a small advisory office has grown into one of Pakistan&apos;s most recognized study abroad consultancies.
               </p>
               <p className="mt-4 text-white/80 leading-relaxed">
-                Over the past two decades, we have helped over 50,000 students secure admissions at prestigious universities across the UK, USA, Canada, Australia, Europe, and beyond. Our success stems from a deep commitment to understanding each student&apos;s unique aspirations and providing tailored guidance that maximizes their potential.
+                Over the years, we have helped over 1000 students secure admissions at prestigious universities across the UK, USA, Canada, Australia, Europe, and beyond. Our success stems from a deep commitment to understanding each student&apos;s unique aspirations and providing tailored guidance that maximizes their potential.
               </p>
               <p className="mt-4 text-white/80 leading-relaxed">
-                Today, with 250+ partner institutions and a 98% visa success rate, MAK stands as a testament to what dedicated, student focused consultancy can achieve. We do not just process applications, we build futures.
+                Today, with 2 global offices and a 98% visa success rate, MAK stands as a testament to what dedicated, student focused consultancy can achieve. We do not just process applications, we build futures.
               </p>
             </AnimatedSection>
 
             <AnimatedSection delay={0.2}>
               <div className="grid grid-cols-2 gap-4">
                 <div className="p-6 rounded-2xl border border-white/5 bg-white/[0.02]">
-                  <p className="text-[#c9a84c] font-bold text-3xl">2003</p>
+                  <p className="text-[#c9a84c] font-bold text-3xl">2020</p>
                   <p className="text-white/40 text-sm mt-2">Year Established</p>
                 </div>
                 <div className="p-6 rounded-2xl border border-white/5 bg-white/[0.02]">
-                  <p className="text-[#c9a84c] font-bold text-3xl">50K+</p>
+                  <p className="text-[#c9a84c] font-bold text-3xl">1000+</p>
                   <p className="text-white/40 text-sm mt-2">Students Placed</p>
                 </div>
                 <div className="p-6 rounded-2xl border border-white/5 bg-white/[0.02]">
-                  <p className="text-[#c9a84c] font-bold text-3xl">250+</p>
-                  <p className="text-white/40 text-sm mt-2">Partner Universities</p>
+                  <p className="text-[#c9a84c] font-bold text-3xl">2</p>
+                  <p className="text-white/40 text-sm mt-2">Global Offices</p>
                 </div>
                 <div className="p-6 rounded-2xl border border-white/5 bg-white/[0.02]">
                   <p className="text-[#c9a84c] font-bold text-3xl">98%</p>
